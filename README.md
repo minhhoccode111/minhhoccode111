@@ -17,12 +17,11 @@ When I'm not writing code, you will find me:
 ## Environment
 
 - **[Ubuntu](https://ubuntu.com/)**
-- **[NeoVim](https://neovim.io/)**
-- **[tmux](https://github.com/tmux/tmux)**
-- **[OpenCode](https://opencode.ai/)**
 - **[Ghostty](https://ghostty.org/)**
+- **[tmux](https://github.com/tmux/tmux)**
+- **[NeoVim](https://neovim.io/)**
+- **[OpenCode](https://opencode.ai/)**
 - **[Brave](https://brave.com/)**
-- **[Obsidian](https://obsidian.md/)**
 
 ## Contacts
 
